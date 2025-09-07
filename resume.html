@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bhuvan Royal Kammili – Resume</title>
+  <style>
+    :root {
+      --text: #0f172a;           /* slate-900 */
+      --muted: #475569;          /* slate-600 */
+      --accent: #2563eb;         /* blue-600 */
+      --line: #e2e8f0;           /* slate-200 */
+      --bg: #ffffff;
+    }
+    html, body { height: 100%; }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background: var(--bg);
+      margin: 0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    /* Canvas */
+    .page {
+      max-width: 850px; /* ~A4 width on typical screens */
+      margin: 32px auto;
+      background: #fff;
+      box-shadow: 0 4px 24px rgba(2,6,23,0.08);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+    header {
+      padding: 28px 32px 18px 32px;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 60%);
+      border-bottom: 1px solid var(--line);
+    }
+    .name {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      margin: 0 0 6px 0;
+    }
+    .role {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      letter-spacing: 0.3px;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 18px;
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .contact a { color: var(--accent); text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+
+    /* Content grid */
+    .content { display: grid; grid-template-columns: 1fr; gap: 18px; padding: 20px 28px 28px; }
+    @media (min-width: 860px) { .content { grid-template-columns: 1.15fr 0.85fr; gap: 24px; } }
+
+    h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--muted);
+      margin: 18px 0 10px;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: -8px;
+      width: 48px; height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    .card { padding-top: 6px; }
+    .item { margin: 12px 0; }
+    .item .top {
+      display: flex; justify-content: space-between; align-items: baseline;
+      gap: 12px; flex-wrap: wrap;
+    }
+    .item .title { font-weight: 700; }
+    .item .meta { color: var(--muted); font-size: 13px; }
+    .item ul { margin: 8px 0 0 18px; padding: 0; }
+    .item li { margin: 4px 0; line-height: 1.35; }
+
+    .pill { display: inline-block; padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; margin: 6px 6px 0 0; }
+
+    .summary {
+      font-size: 14px; line-height: 1.55; color: var(--text);
+      background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-top: 8px;
+    }
+
+    /* Print styles */
+    @media print {
+      body { background: #fff; }
+      .page { box-shadow: none; border: none; border-radius: 0; margin: 0; }
+      header { background: #fff; border-bottom: 1px solid #ddd; }
+      .content { padding: 16px 24px 24px; }
+      a { color: #000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page" role="document" aria-label="Resume">
+    <header>
+      <h1 class="name">Bhuvan Royal Kammili</h1>
+      <p class="role">Front‑End Web Developer (B.Tech, 3rd Year)</p>
+      <div class="contact" aria-label="Contact">
+        <span>📧 <a href="mailto:bhuvanroyal.kammili@gmail.com">bhuvanroyal.kammili@gmail.com</a></span>
+        <span>🔗 <a href="https://www.linkedin.com/in/bhuvan-royal-25a2142a1/" target="_blank" rel="noopener">LinkedIn</a></span>
+      </div>
+    </header>
+
+    <section class="content">
+      <!-- LEFT COLUMN -->
+      <section aria-label="Main">
+        <!-- Summary -->
+        <h2>Summary</h2>
+        <div class="card summary">
+          I’m Bhuvan Royal, a passionate front‑end web developer focused on building clean, responsive interfaces. I’ve completed two internships (Gen‑AI and Front‑End) and participated in a college hackathon (Driver Distraction project). Comfortable with HTML/CSS, JavaScript/Node.js, Python, and Java; eager to learn Microsoft technologies and build production‑ready experiences.
+        </div>
+
+        <!-- Projects / Experience -->
+        <h2>Experience & Projects</h2>
+        <div class="card">
+          <div class="item">
+            <div class="top">
+              <div class="title">Front‑End Developer Intern – CodeAlpha</div>
+              <div class="meta">Internship</div>
+            </div>
+            <ul>
+              <li>Built front‑end components and pages using HTML, CSS, and JavaScript with a focus on responsive UI and reusability.</li>
+              <li>Implemented features like media players, forms, and UI interactions; collaborated via Git and documented usage.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="top">
+              <div class="title">Gen AI Intern – Indian Servers</div>
+              <div class="meta">Internship</div>
+            </div>
+            <ul>
+              <li>Explored LLM‑based application workflows and prompt engineering basics for practical AI features.</li>
+              <li>Contributed to simple prototypes integrating AI endpoints and front‑end views.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="top">
+              <div class="title">Driver Distraction Detector</div>
+              <div class="meta">College Hackathon Project</div>
+            </div>
+            <ul>
+              <li>Developed a prototype to detect phone‑use, yawning, and eyes‑closed events using computer vision and rule‑based logic.</li>
+              <li>Built a lightweight front‑end to display live status and alerts; presented at a college hackathon.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <h2>Education</h2>
+        <div class="card">
+          <div class="item">
+            <div class="top">
+              <div class="title">B.Tech – Dhanekula Institute of Engineering & Technology</div>
+              <div class="meta">2023 – 2027</div>
+            </div>
+            <div class="meta">CGPA: 7.9 (current)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN -->
+      <aside aria-label="Sidebar">
+        <!-- Skills -->
+        <h2>Technical Skills</h2>
+        <div class="card">
+          <div class="item">
+            <div class="title" style="margin-bottom:6px">Languages & Core</div>
+            <div>
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">Python</span>
+              <span class="pill">Java</span>
+            </div>
+          </div>
+          <div class="item">
+            <div class="title" style="margin-bottom:6px">Frameworks & Tools</div>
+            <div>
+              <span class="pill">Node.js</span>
+              <span class="pill">Web Development</span>
+              <span class="pill">Git & GitHub</span>
+              <span class="pill">Responsive UI</span>
+            </div>
+          </div>
+          <div class="item">
+            <div class="title" style="margin-bottom:6px">Interests</div>
+            <div>
+              <span class="pill">Front‑End Engineering</span>
+              <span class="pill">Azure & Cloud</span>
+              <span class="pill">AI‑assisted Apps</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <h2>Certifications</h2>
+        <div class="card">
+          <div class="item">
+            <div class="title">Infosys Springboard – Multiple Courses</div>
+            <div class="meta">Foundational web/tech coursework completed</div>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <h2>Links</h2>
+        <div class="card">
+          <div class="item">
+            <div class="meta">LinkedIn: <a href="https://www.linkedin.com/in/bhuvan-royal-25a2142a1/" target="_blank" rel="noopener">/in/bhuvan-royal-25a2142a1</a></div>
+            <!-- Add GitHub if available -->
+          </div>
+        </div>
+
+        <!-- Extras -->
+        <h2>Highlights</h2>
+        <div class="card">
+          <ul style="margin:6px 0 0 18px">
+            <li>Two internships: Gen‑AI (Indian Servers) and Front‑End (CodeAlpha).</li>
+            <li>Hands‑on with UI building, basic Node.js, and collaborative workflows.</li>
+            <li>College hackathon participation with a CV‑based safety project.</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
